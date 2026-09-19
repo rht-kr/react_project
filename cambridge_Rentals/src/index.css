@@ -1,0 +1,513 @@
+/* =========================
+   Cambridge Rentals - Global CSS
+   ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+body {
+    font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Helvetica,
+        Arial,
+        sans-serif;
+
+    background-color: #f8fafc;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+/* =========================
+   Links
+   ========================= */
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+/* =========================
+   Buttons
+   ========================= */
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid rgba(37, 99, 235, 0.25);
+    outline-offset: 2px;
+}
+
+/* =========================
+   Images
+   ========================= */
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* =========================
+   Inputs
+   ========================= */
+
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+/* =========================
+   Container
+   ========================= */
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* =========================
+   Navbar
+   ========================= */
+
+.navbar {
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-container {
+    max-width: 1200px;
+    height: 72px;
+    margin: 0 auto;
+    padding: 0 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #2563eb;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #475569;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #2563eb;
+}
+
+/* =========================
+   Hero Section
+   ========================= */
+
+.hero {
+    min-height: 520px;
+    padding: 90px 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        linear-gradient(135deg,
+            rgba(37, 99, 235, 0.95),
+            rgba(30, 64, 175, 0.92));
+    color: white;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 900px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 64px);
+    line-height: 1.1;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 35px;
+    font-size: 18px;
+    color: #dbeafe;
+}
+
+/* =========================
+   Search Box
+   ========================= */
+
+.search-box {
+    max-width: 900px;
+    margin: 0 auto;
+
+    padding: 10px;
+    background: white;
+    border-radius: 14px;
+
+    display: flex;
+    gap: 10px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.search-box input,
+.search-box select {
+    flex: 1;
+    min-width: 0;
+
+    padding: 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+
+    color: #334155;
+    background: #ffffff;
+}
+
+.search-button {
+    padding: 15px 25px;
+    border-radius: 9px;
+
+    background: #2563eb;
+    color: white;
+
+    font-weight: 700;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.search-button:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+/* =========================
+   Sections
+   ========================= */
+
+.section {
+    padding: 80px 24px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #64748b;
+    font-size: 17px;
+}
+
+/* =========================
+   Property Grid
+   ========================= */
+
+.property-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+/* =========================
+   Property Card
+   ========================= */
+
+.property-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.property-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(15, 23, 42, 0.12);
+}
+
+.property-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.property-info {
+    padding: 22px;
+}
+
+.property-info h3 {
+    color: #0f172a;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.property-location {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.property-price {
+    color: #2563eb;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.property-price span {
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+/* =========================
+   Card Button
+   ========================= */
+
+.property-button {
+    width: 100%;
+    margin-top: 18px;
+
+    padding: 12px 18px;
+
+    background: #2563eb;
+    color: white;
+
+    border-radius: 8px;
+    font-weight: 600;
+
+    transition: background 0.2s ease;
+}
+
+.property-button:hover {
+    background: #1d4ed8;
+}
+
+/* =========================
+   Features
+   ========================= */
+
+.features {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    padding: 35px 25px;
+
+    text-align: center;
+
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+}
+
+.feature-icon {
+    width: 55px;
+    height: 55px;
+
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #dbeafe;
+    color: #2563eb;
+
+    border-radius: 50%;
+
+    font-size: 24px;
+}
+
+.feature-card h3 {
+    margin-bottom: 8px;
+    color: #0f172a;
+}
+
+.feature-card p {
+    color: #64748b;
+}
+
+/* =========================
+   Footer
+   ========================= */
+
+.footer {
+    padding: 50px 24px;
+
+    background: #0f172a;
+    color: white;
+
+    text-align: center;
+}
+
+.footer p {
+    color: #94a3b8;
+}
+
+/* =========================
+   Utility Classes
+   ========================= */
+
+.text-center {
+    text-align: center;
+}
+
+.mt-20 {
+    margin-top: 20px;
+}
+
+.mb-20 {
+    margin-bottom: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* =========================
+   Responsive Design
+   ========================= */
+
+@media (max-width: 900px) {
+    .property-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar-container {
+        height: auto;
+        min-height: 65px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box input,
+    .search-box select,
+    .search-button {
+        width: 100%;
+    }
+
+    .section {
+        padding: 55px 20px;
+    }
+
+    .section-title h2 {
+        font-size: 30px;
+    }
+
+    .property-grid,
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .property-card img {
+        height: 230px;
+    }
+}

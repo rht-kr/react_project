@@ -1,0 +1,26 @@
+.property-attribute {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.property-attribute-icon {
+    color: #2CDEB6;
+    display: flex;
+    align-items: center;
+}
+
+.property-attribute-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.property-attribute-label {
+    font-size: 0.8rem;
+    color: #777;
+}
+
+.property-attribute-value {
+    font-weight: bold;
+    color: #333;
+}

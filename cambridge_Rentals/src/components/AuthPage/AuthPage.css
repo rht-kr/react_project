@@ -1,0 +1,197 @@
+.auth-page,
+.account-page {
+    min-height: calc(100vh - 8rem);
+    display: grid;
+    place-items: center;
+    padding: 7rem 1.5rem 5rem;
+}
+
+.auth-card,
+.account-card {
+    width: min(100%, 28rem);
+    padding: 2.25rem;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 1rem;
+    box-shadow: 0 1rem 2.5rem rgba(38, 38, 55, 0.12);
+    animation: auth-reveal 0.45s ease both;
+}
+
+.eyebrow {
+    color: #2cdeb6;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+}
+
+.auth-card h1,
+.account-card h1 {
+    margin: 0.45rem 0;
+    color: #262637;
+}
+
+.auth-intro,
+.account-card > p {
+    color: #64748b;
+    margin-bottom: 1.5rem;
+}
+
+.profile-email {
+    margin-bottom: 1rem !important;
+}
+
+.profile-summary {
+    display: grid;
+    gap: 0.45rem;
+    margin-bottom: 1.5rem;
+    padding: 0.85rem;
+    border-radius: 0.6rem;
+    color: #475569;
+    background: #f0fdfa;
+    font-size: 0.9rem;
+}
+
+.profile-form {
+    display: grid;
+    gap: 1rem;
+}
+
+.profile-form h2 {
+    color: #262637;
+    font-size: 1.1rem;
+}
+
+.profile-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+}
+
+.profile-form label {
+    display: grid;
+    gap: 0.35rem;
+    color: #334155;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.profile-form input,
+.profile-form textarea {
+    width: 100%;
+    padding: 0.65rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 0.5rem;
+    font: inherit;
+    resize: vertical;
+}
+
+.notification-option {
+    display: flex !important;
+    grid-template-columns: auto 1fr;
+    align-items: flex-start;
+    gap: 0.5rem !important;
+    font-weight: 500 !important;
+}
+
+.notification-option input {
+    width: auto;
+    margin-top: 0.25rem;
+}
+
+.save-profile-button {
+    padding: 0.8rem 1rem;
+    border-radius: 0.5rem;
+    color: #262637;
+    background: #2cdeb6;
+    font-weight: 700;
+}
+
+.profile-success {
+    color: #15803d;
+    font-size: 0.9rem;
+}
+
+.rental-status-card {
+    display: grid;
+    gap: 0.35rem;
+    margin-top: 1.25rem;
+    padding: 1rem;
+    border: 1px solid #dbe5e3;
+    border-radius: 0.6rem;
+    color: #475569;
+    background: #f8fafc;
+}
+
+.rental-status-card strong {
+    color: #262637;
+}
+
+.auth-card form {
+    display: grid;
+    gap: 1rem;
+}
+
+.auth-card label {
+    display: grid;
+    gap: 0.35rem;
+    color: #334155;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+}
+
+.auth-submit,
+.account-actions button {
+    padding: 0.8rem 1rem;
+    border-radius: 0.5rem;
+    background: #262637;
+    color: white;
+    font-weight: 700;
+}
+
+.form-error {
+    color: #dc3545;
+    font-size: 0.9rem;
+}
+
+.auth-switch {
+    margin-top: 1.25rem;
+    text-align: center;
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+.auth-switch button {
+    color: #128d72;
+    background: transparent;
+    font-weight: 700;
+}
+
+.account-actions {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+.secondary-button {
+    background: #e2e8f0 !important;
+    color: #262637 !important;
+}
+
+@media (max-width: 600px) {
+    .profile-fields {
+        grid-template-columns: 1fr;
+    }
+}
+
+@keyframes auth-reveal {
+    from { opacity: 0; transform: translateY(1rem); }
+    to { opacity: 1; transform: translateY(0); }
+}

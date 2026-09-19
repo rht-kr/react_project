@@ -1,0 +1,38 @@
+.property-banner {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.property-banner-image {
+    width: 100%;
+    display: block;
+}
+
+.property-banner-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    color: white;
+    padding: 20px;
+}
+
+.let-agreed {
+    position: absolute;
+    top: 9px;
+    left: 6px;
+    background-color: red;
+    color: white;
+    padding: 8px 10px;
+    z-index: 1;
+    border-radius: 8px;
+}
+
+.let-agreed p {
+    margin: 0;
+    color: white;
+    font-weight: 500;
+    font-size: 10px;
+    font: bold;
+
+}

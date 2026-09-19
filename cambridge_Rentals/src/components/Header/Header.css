@@ -1,0 +1,168 @@
+.header {
+
+
+    /* Fix the header at the top of the viewport */
+    position: fixed;
+
+    /* Align the header at the top */
+    top: 0;
+
+    /* Align the header to the left edge */
+    left: 0;
+
+    /* Align the header to the right edge */
+    right: 0;
+
+    /* Ensure the header stays above other contents */
+    z-index: 10;
+
+    /* Use flexbox for layout */
+    display: flex;
+
+    /* Distribute space between elements */
+    justify-content: space-between;
+
+    /* Set. the background color */
+    background-color: #262637;
+
+    /* Use white text */
+    color: #ffff;
+
+
+    /* Add padding inside the header */
+    padding: 0.625rem 1.25rem;
+    /* 10px = 0.625rem, 20px = 1.25rem */
+    animation: header-slide-down 0.5s ease both;
+}
+
+.item .icon {
+
+    /* Set the icon color */
+    color: #2CDEB6;
+
+    /* Add spacing to the right of the icon */
+    margin-right: 8px;
+    transition: transform 0.25s ease;
+
+}
+
+.item:hover .icon {
+    transform: scale(1.15) rotate(-6deg);
+}
+
+@keyframes header-slide-down {
+    from {
+        opacity: 0;
+        transform: translateY(-100%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.item {
+    display: flex;
+    align-items: center;
+}
+
+.item span {
+    font-weight: bold;
+}
+
+.brand {
+    font-size: 1.25rem;
+    /* 20px = 1.25rem */
+}
+
+.brand-button,
+.header-actions button {
+    border: 0;
+    font: inherit;
+}
+
+.brand-button {
+    color: inherit;
+    background: transparent;
+}
+
+.menu-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    margin: 0 1rem;
+}
+
+.menu-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.45rem 0.65rem;
+    border-radius: 0.35rem;
+    color: #ffffff;
+    background: transparent;
+    font: inherit;
+    white-space: nowrap;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.menu-link:hover,
+.menu-link:focus-visible {
+    color: #262637;
+    background-color: #2cdeb6;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.login-link,
+.account-link,
+.logout-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    color: white;
+    background: transparent;
+}
+
+.signup-link {
+    padding: 0.5rem 0.8rem;
+    border-radius: 0.4rem;
+    color: #262637 !important;
+    background: #2cdeb6 !important;
+    font-weight: 700 !important;
+}
+
+.contact {
+    font-size: 1rem;
+    /* 16px = 1rem */
+}
+
+/* Media query for smaller screens */
+@media (max-width: 800px) {
+    .header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .item {
+        margin-bottom: 0.5rem;
+    }
+
+    .menu-bar {
+        order: 2;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin: 0.25rem 0 0.5rem;
+    }
+
+    .header-actions {
+        order: 3;
+    }
+
+}

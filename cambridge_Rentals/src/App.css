@@ -1,0 +1,271 @@
+html {
+  /* Default root font size */
+  font-size: 16px;
+}
+
+.app {
+  /* Default margin-top */
+  margin-top: 4rem;
+  margin-bottom: 8rem;
+}
+
+.home-hero {
+  padding: 2rem 1.25rem 1.5rem;
+  text-align: center;
+  background: linear-gradient(135deg, #e8fffa, #f8fafc);
+}
+
+.home-hero > p {
+  margin-top: 0.5rem;
+  color: #64748b;
+}
+
+.search-panel {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 1fr auto;
+  gap: 0.75rem;
+  max-width: 62rem;
+  margin: 1.5rem auto 0;
+  padding: 1rem;
+  text-align: left;
+  background: #ffffff;
+  border: 1px solid #dbe5e3;
+  border-radius: 0.75rem;
+  box-shadow: 0 0.75rem 2rem rgba(38, 38, 55, 0.08);
+}
+
+.search-panel label {
+  display: grid;
+  gap: 0.3rem;
+  color: #475569;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.search-panel input,
+.search-panel select {
+  min-width: 0;
+  padding: 0.65rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.4rem;
+  background: #fff;
+}
+
+.search-panel button {
+  align-self: end;
+  padding: 0.7rem 1rem;
+  border-radius: 0.4rem;
+  color: #262637;
+  background: #2cdeb6;
+  font-weight: 700;
+}
+
+.category-section,
+.property-section {
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 0;
+}
+
+.favorites-page {
+  padding-top: 2rem;
+}
+
+.favorites-page h1 {
+  color: #262637;
+  text-align: center;
+}
+
+.favorites-intro,
+.empty-state {
+  margin-top: 0.5rem;
+  color: #64748b;
+  text-align: center;
+}
+
+.category-section h2,
+.property-section h2 {
+  color: #262637;
+  font-size: 1.35rem;
+  text-align: center;
+}
+
+.category-list {
+  display: flex;
+  justify-content: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+  margin-top: 0.8rem;
+}
+
+.category-list button {
+  padding: 0.55rem 0.9rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  color: #262637;
+  background: #fff;
+}
+
+.category-list button:hover {
+  border-color: #2cdeb6;
+  background: #e8fffa;
+}
+
+.discovery-section,
+.content-grid,
+.trust-section {
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 0;
+}
+
+.discovery-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.discovery-block,
+.content-card,
+.trust-section > div {
+  padding: 1.25rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  background: #ffffff;
+}
+
+.discovery-block h2,
+.content-card h2,
+.trust-section h2 {
+  color: #262637;
+  font-size: 1.1rem;
+}
+
+.filter-chip-list,
+.amenity-list,
+.trust-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.filter-chip-list button,
+.amenity-list span,
+.trust-list span {
+  padding: 0.45rem 0.7rem;
+  border: 1px solid #dbe5e3;
+  border-radius: 999px;
+  color: #475569;
+  background: #f8fafc;
+}
+
+.filter-chip-list button:hover {
+  border-color: #2cdeb6;
+  background: #e8fffa;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.content-card p,
+.testimonial {
+  margin-top: 0.5rem;
+  color: #64748b;
+}
+
+.mini-property-list {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.rating-line {
+  margin-top: 0.8rem;
+  color: #eab308;
+}
+
+.rating-line strong {
+  color: #262637;
+}
+
+.visit-card form {
+  display: grid;
+  gap: 0.6rem;
+  margin-top: 0.75rem;
+}
+
+.visit-card select,
+.visit-card input {
+  padding: 0.6rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.4rem;
+}
+
+.visit-card button {
+  padding: 0.65rem;
+  border-radius: 0.4rem;
+  color: #262637;
+  background: #2cdeb6;
+  font-weight: 700;
+}
+
+.success-message {
+  color: #15803d !important;
+}
+
+.trust-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  padding-bottom: 2rem;
+}
+
+.quick-links {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin: 1rem 1rem 0;
+}
+
+.quick-links button {
+  padding: 0.55rem 0.9rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  background: white;
+  color: #262637;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.quick-links button:hover {
+  background: #d9fff5;
+  transform: translateY(-2px);
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+/* Media query for screens under 800px */
+@media (max-width: 800px) {
+  .app {
+    margin-top: 10rem;
+  }
+
+  .search-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .discovery-section,
+  .content-grid,
+  .trust-section {
+    grid-template-columns: 1fr;
+  }
+}

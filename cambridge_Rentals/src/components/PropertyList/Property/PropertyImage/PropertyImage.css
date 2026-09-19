@@ -1,0 +1,27 @@
+.property-image {
+    /* Ensure the image takes up the full width of its parent */
+    width: 100%;
+    /* Set a consistent height for the image container */
+    height: 200px;
+    /* Scale the background image to cover the entire container */
+    background-size: cover;
+    /* Center the background image*/
+    background-position: center;
+    /* Create a positioning context for child elements */
+    position: relative;
+    overflow: hidden;
+}
+
+.property-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.38));
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.property-image:hover::after {
+    opacity: 1;
+}
